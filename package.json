@@ -1,0 +1,27 @@
+{
+  "name": "colobox-control",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "server": "node server/index.js",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "cd client && npm run build",
+    "test": "node --test server/*.test.js",
+    "install:service": "node scripts/install-launchd-service.js",
+    "uninstall:service": "node scripts/uninstall-launchd-service.js",
+    "setup:mac-mini": "npm run build && sudo npm run install:service"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "concurrently": "^9.2.1",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "ws": "^8.20.0"
+  }
+}

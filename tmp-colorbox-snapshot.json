@@ -1,0 +1,201 @@
+{
+  "cscFilter": "None",
+  "inColorimetry": "BT.709",
+  "inRange": "SMPTEFull",
+  "lut1d_1": {
+    "colorCorrector": {
+      "blackBlue": 0,
+      "blackGreen": 0,
+      "blackRed": 0,
+      "gainBlue": 1,
+      "gainGreen": 1,
+      "gainRed": 1,
+      "gammaBlue": 0,
+      "gammaGreen": 0,
+      "gammaRed": 0,
+      "unitsBlack": "IRE",
+      "unitsGain": "",
+      "unitsGamma": ""
+    },
+    "dynamic": true,
+    "enabled": true,
+    "libraryEntry": 1000,
+    "procAmp": {
+      "black": 0,
+      "gain": 1,
+      "hue": 0,
+      "sat": 0.38,
+      "unitsBlack": "IRE",
+      "unitsGain": "",
+      "unitsHue": "degrees",
+      "unitsSat": ""
+    }
+  },
+  "lut1d_2": {
+    "colorCorrector": {
+      "blackBlue": 0,
+      "blackGreen": 0,
+      "blackRed": 0,
+      "gainBlue": 1,
+      "gainGreen": 1,
+      "gainRed": 1,
+      "gammaBlue": 0,
+      "gammaGreen": 0,
+      "gammaRed": 0,
+      "unitsBlack": "IRE",
+      "unitsGain": "",
+      "unitsGamma": ""
+    },
+    "dynamic": false,
+    "enabled": true,
+    "libraryEntry": 0,
+    "procAmp": {
+      "black": 0,
+      "gain": 1,
+      "hue": 0,
+      "sat": 1,
+      "unitsBlack": "IRE",
+      "unitsGain": "",
+      "unitsHue": "degrees",
+      "unitsSat": ""
+    }
+  },
+  "lut1d_3": {
+    "colorCorrector": {
+      "blackBlue": 0,
+      "blackGreen": 0,
+      "blackRed": 0,
+      "gainBlue": 1,
+      "gainGreen": 1,
+      "gainRed": 1,
+      "gammaBlue": 0,
+      "gammaGreen": 0,
+      "gammaRed": 0,
+      "unitsBlack": "IRE",
+      "unitsGain": "",
+      "unitsGamma": ""
+    },
+    "dynamic": false,
+    "enabled": true,
+    "libraryEntry": 0,
+    "procAmp": {
+      "black": 0,
+      "gain": 1,
+      "hue": 0,
+      "sat": 1,
+      "unitsBlack": "IRE",
+      "unitsGain": "",
+      "unitsHue": "degrees",
+      "unitsSat": ""
+    }
+  },
+  "lut1d_4": {
+    "colorCorrector": {
+      "blackBlue": 0,
+      "blackGreen": 0,
+      "blackRed": 0,
+      "gainBlue": 1,
+      "gainGreen": 1,
+      "gainRed": 1,
+      "gammaBlue": 0,
+      "gammaGreen": 0,
+      "gammaRed": 0,
+      "unitsBlack": "IRE",
+      "unitsGain": "",
+      "unitsGamma": ""
+    },
+    "dynamic": false,
+    "enabled": true,
+    "libraryEntry": 0,
+    "procAmp": {
+      "black": 0,
+      "gain": 1,
+      "hue": 0,
+      "sat": 1,
+      "unitsBlack": "IRE",
+      "unitsGain": "",
+      "unitsHue": "degrees",
+      "unitsSat": ""
+    }
+  },
+  "lut3d_1": {
+    "colorCorrector": {
+      "blackBlue": 0,
+      "blackGreen": 0,
+      "blackRed": 0,
+      "gainBlue": 1,
+      "gainGreen": 1,
+      "gainRed": 1,
+      "gammaBlue": 0,
+      "gammaGreen": 0,
+      "gammaRed": 0
+    },
+    "dynamic": true,
+    "enabled": true,
+    "libraryEntry": 0,
+    "procAmp": {
+      "sat": 1
+    }
+  },
+  "m3x3_2": {
+    "colorCorrector": {
+      "blackBlue": 0,
+      "blackGreen": 0,
+      "blackRed": 0,
+      "gainBlue": 1,
+      "gainGreen": 1,
+      "gainRed": 1,
+      "gammaBlue": 0,
+      "gammaGreen": 0,
+      "gammaRed": 0,
+      "unitsBlack": "IRE",
+      "unitsGain": "",
+      "unitsGamma": ""
+    },
+    "dynamic": false,
+    "enabled": true,
+    "libraryEntry": 0,
+    "procAmp": {
+      "black": 0,
+      "gain": 1,
+      "hue": 0,
+      "sat": 1,
+      "unitsBlack": "IRE",
+      "unitsGain": "",
+      "unitsHue": "degrees",
+      "unitsSat": ""
+    }
+  },
+  "m3x3_3": {
+    "colorCorrector": {
+      "blackBlue": 0,
+      "blackGreen": 0,
+      "blackRed": 0,
+      "gainBlue": 1,
+      "gainGreen": 1,
+      "gainRed": 1,
+      "gammaBlue": 0,
+      "gammaGreen": 0,
+      "gammaRed": 0,
+      "unitsBlack": "IRE",
+      "unitsGain": "",
+      "unitsGamma": ""
+    },
+    "dynamic": false,
+    "enabled": true,
+    "libraryEntry": 0,
+    "procAmp": {
+      "black": 0,
+      "gain": 1,
+      "hue": 0,
+      "sat": 1,
+      "unitsBlack": "IRE",
+      "unitsGain": "",
+      "unitsHue": "degrees",
+      "unitsSat": ""
+    }
+  },
+  "outColorimetry": "BT.709",
+  "outRange": "SMPTEFull",
+  "transferCharacteristic": "HLG"
+}

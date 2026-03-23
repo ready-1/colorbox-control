@@ -1,0 +1,22 @@
+{
+  "ip": "172.29.14.51",
+  "grade": {
+    "lift": {
+      "x": 0,
+      "y": 0,
+      "master": 0
+    },
+    "gamma": {
+      "x": 0,
+      "y": 0,
+      "master": 0
+    },
+    "gain": {
+      "x": 0,
+      "y": 0,
+      "master": 0
+    },
+    "saturation": 1
+  },
+  "attached": true
+}
